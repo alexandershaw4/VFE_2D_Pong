@@ -2,7 +2,7 @@
 
 A minimal MATLAB demo of an **active inference** / **variational free energy (VFE)** agent playing a 2D Pong-style task. The agent maintains beliefs over hidden states and selects paddle actions by (approx.) minimizing expected free energy.
 
-> Repo: `alexandershaw4/VFE_2D_Pong` (MATLAB) :contentReference[oaicite:0]{index=0}
+> Repo: `alexandershaw4/VFE_2D_Pong` (MATLAB) 
 
 ---
 
